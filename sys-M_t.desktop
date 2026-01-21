@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=sys-M_t System Monitor
+Comment=Monitor and manage system resources
+Exec=/usr/local/bin/sys-M_t_launcher
+Icon=utilities-system-monitor
+Terminal=false
+Type=Application
+Categories=System;Monitor;

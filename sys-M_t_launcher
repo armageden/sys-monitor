@@ -1,0 +1,4 @@
+#!/bin/bash
+xhost +si:localuser:root
+pkexec env DISPLAY=$DISPLAY XAUTHORITY=$XAUTHORITY GDK_BACKEND=x11 /usr/local/bin/sys-M_t_gui
+xhost -si:localuser:root
